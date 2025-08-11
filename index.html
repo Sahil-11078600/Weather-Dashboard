@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather App</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Fonts & Material Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <div class="weather-card" role="region" aria-label="Weather card">
+      <h1>🌤 Weather App</h1>
+
+      <div class="form-row">
+        <input type="text" id="city-input" placeholder="Enter city name" aria-label="City name">
+        <button id="get-weather-btn" aria-label="Search weather">Get Weather</button>
+      </div>
+
+      <div id="loader" class="loader" aria-hidden="true" style="display:none;"></div>
+      <p id="error-message" class="error-message" role="alert" aria-live="assertive"></p>
+
+      <div id="weather-info-container" class="weather-info" aria-live="polite"></div>
+    </div>
+
+    <footer class="credit">Made by Jawad</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
